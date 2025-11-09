@@ -1,2 +1,24 @@
-# AI-Expense-Tracker
-Sure 👍 — here’s a shorter version under **340 characters**:  > 💸 AI-powered Expense Tracker built with Streamlit and Scikit-learn. Predicts whether you spent alone or with friends and what you likely purchased based on amount, time, and day. Features an interactive web UI, trained ML models, and smart spending insights.
+# 💸 AI Expense Tracker App
+
+A machine learning powered Streamlit web app that predicts your spending pattern:
+- 🧍 Predicts whether you spent **alone or with a friend**
+- 🍕 Predicts what item you likely spent on
+- 📊 Built with **Python, Scikit-learn, and Streamlit**
+
+## 🚀 Features
+- ML models trained on spending data
+- Simple Streamlit interface
+- Interactive predictions
+- Easy to deploy and extend
+
+## 🧠 Technologies
+- Python 🐍
+- Streamlit
+- Scikit-learn
+- Pandas
+
+## ▶️ Run Locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+
